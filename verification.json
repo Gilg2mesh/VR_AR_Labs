@@ -1,0 +1,30 @@
+{
+    "passed": true,
+    "checks": [
+        "Scene contains player, state, socket and at least three RAM parts",
+        "URP pipeline is active",
+        "At least three compatible RAM prefab instances exist",
+        "Player has controller and camera",
+        "Scene contains a RAM module compatible with the socket",
+        "Released RAM falls under gravity",
+        "Floor collider stops the falling RAM",
+        "OnCollisionEnter produces recorded events",
+        "Player can pick up a RAM module",
+        "Held RAM is attached and gravity is suspended",
+        "Held RAM ignores player collisions",
+        "Socket rejects a module still held by the player",
+        "Throw releases the module with physical velocity",
+        "Release restores gravity and player collisions",
+        "Socket rejects an incompatible component",
+        "Thrown module can be picked up again",
+        "Held RAM enters trigger without being installed",
+        "OnTriggerEnter records entry into the mounting zone",
+        "Released compatible RAM snaps into the socket",
+        "Installed RAM aligns with the socket",
+        "Installation counted once",
+        "Installation changes the indicator to green",
+        "Installed RAM cannot be picked up again",
+        "Repeated trigger stays do not duplicate installation"
+    ],
+    "errors": []
+}
