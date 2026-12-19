@@ -1,0 +1,176 @@
+{
+  "utc": "2026-12-19T12:36:28.5864778Z",
+  "unityVersion": "6000.7.1f1",
+  "editor": true,
+  "elapsedSeconds": 538.095947265625,
+  "sampledFrames": 19109,
+  "activeLoader": "OpenXRLoader",
+  "displayRunning": true,
+  "runtimeValidated": true,
+  "hardwareValidated": false,
+  "validationScope": "Observed Unity XR display and three tracked devices; no injected input. Physical hardware and complete interaction workflow are not certified.",
+  "head": {
+    "node": "Head",
+    "name": "Head Tracking - OpenXR",
+    "manufacturer": "OpenXR",
+    "valid": true,
+    "tracked": true,
+    "positionAvailable": true,
+    "rotationAvailable": true,
+    "trackingStateAvailable": true,
+    "trackingState": "Position, Rotation, Velocity, AngularVelocity",
+    "trackedPoseSamples": 19103,
+    "position": {
+      "x": -0.031574077904224396,
+      "y": 0.922208845615387,
+      "z": -0.9444460868835449
+    },
+    "rotation": {
+      "x": 0.08371580392122269,
+      "y": -0.44355395436286926,
+      "z": -0.09259060770273209,
+      "w": -0.8875126242637634
+    },
+    "firstPosition": {
+      "x": 0.0,
+      "y": 1.7000000476837158,
+      "z": 0.0
+    },
+    "positionMin": {
+      "x": -0.7358238101005554,
+      "y": 0.7000595331192017,
+      "z": -2.14381742477417
+    },
+    "positionMax": {
+      "x": 3.408480167388916,
+      "y": 2.0888731479644775,
+      "z": 0.9404310584068298
+    },
+    "positionDelta": {
+      "x": -0.031574077904224396,
+      "y": -0.7777912020683289,
+      "z": -0.9444460868835449
+    },
+    "maxPositionDeltaMeters": 3.6218974590301514,
+    "maxRotationDeltaDegrees": 179.9733123779297,
+    "gripAvailable": false,
+    "triggerAvailable": false,
+    "gripPressed": false,
+    "triggerPressed": false,
+    "gripEverPressed": false,
+    "triggerEverPressed": false
+  },
+  "left": {
+    "node": "LeftHand",
+    "name": "Oculus Touch Controller OpenXR",
+    "manufacturer": "Oculus",
+    "valid": true,
+    "tracked": true,
+    "positionAvailable": true,
+    "rotationAvailable": true,
+    "trackingStateAvailable": true,
+    "trackingState": "Position, Rotation, Velocity, AngularVelocity",
+    "trackedPoseSamples": 19103,
+    "position": {
+      "x": 0.12603773176670074,
+      "y": 0.6347811222076416,
+      "z": -0.603531002998352
+    },
+    "rotation": {
+      "x": -0.2005801498889923,
+      "y": 0.18163596093654633,
+      "z": 0.10486757010221481,
+      "w": 0.956963300704956
+    },
+    "firstPosition": {
+      "x": -0.30000001192092896,
+      "y": 1.3700000047683716,
+      "z": 0.46000000834465027
+    },
+    "positionMin": {
+      "x": -1.0482335090637207,
+      "y": 0.13737702369689941,
+      "z": -2.424142837524414
+    },
+    "positionMax": {
+      "x": 3.2991416454315186,
+      "y": 1.6369537115097046,
+      "z": 1.1013011932373047
+    },
+    "positionDelta": {
+      "x": 0.4260377287864685,
+      "y": -0.73521888256073,
+      "z": -1.0635310411453247
+    },
+    "maxPositionDeltaMeters": 3.8128185272216797,
+    "maxRotationDeltaDegrees": 179.14193725585938,
+    "gripAvailable": true,
+    "triggerAvailable": true,
+    "gripPressed": false,
+    "triggerPressed": false,
+    "gripEverPressed": true,
+    "triggerEverPressed": true
+  },
+  "right": {
+    "node": "RightHand",
+    "name": "Oculus Touch Controller OpenXR",
+    "manufacturer": "Oculus",
+    "valid": true,
+    "tracked": true,
+    "positionAvailable": true,
+    "rotationAvailable": true,
+    "trackingStateAvailable": true,
+    "trackingState": "Position, Rotation, Velocity, AngularVelocity",
+    "trackedPoseSamples": 19103,
+    "position": {
+      "x": 0.3779774010181427,
+      "y": 0.734030544757843,
+      "z": -0.36017879843711853
+    },
+    "rotation": {
+      "x": 0.5162526369094849,
+      "y": -0.3378370404243469,
+      "z": -0.30196085572242737,
+      "w": -0.7267524003982544
+    },
+    "firstPosition": {
+      "x": -0.42410847544670105,
+      "y": 2.011242628097534,
+      "z": 0.2979552149772644
+    },
+    "positionMin": {
+      "x": -0.92385333776474,
+      "y": 0.2883709967136383,
+      "z": -2.341198205947876
+    },
+    "positionMax": {
+      "x": 3.353691339492798,
+      "y": 2.011242628097534,
+      "z": 1.1363210678100586
+    },
+    "positionDelta": {
+      "x": 0.8020858764648438,
+      "y": -1.277212142944336,
+      "z": -0.6581339836120605
+    },
+    "maxPositionDeltaMeters": 4.038642406463623,
+    "maxRotationDeltaDegrees": 179.99859619140625,
+    "gripAvailable": true,
+    "triggerAvailable": true,
+    "gripPressed": false,
+    "triggerPressed": false,
+    "gripEverPressed": true,
+    "triggerEverPressed": true
+  },
+  "progress": {
+    "available": true,
+    "grabs": 34,
+    "throws": 3,
+    "socketInstallations": 1,
+    "teleports": 4,
+    "collisions": 41
+  },
+  "capturePath": "Evidence/Lab2/meta-manual-initial.png",
+  "captureRequested": true,
+  "captureFileExists": true
+}

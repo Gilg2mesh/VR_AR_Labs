@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-19",
+  "basicManualWorkflow": "confirmed_by_runtime_observations_and_user_feedback",
+  "runtimeEvidence": "meta-manual-final.json",
+  "screenshot": "user-ram-installed.png",
+  "screenshotSha256": "5c67a4c4f5d8f04295c429c0cf92e731b03a512ffdea67a25edd7e6a4db97387",
+  "screenshotProgress": {
+    "grabs": 12,
+    "throws": 0,
+    "teleports": 4,
+    "collisions": 30,
+    "socketInstallations": 1,
+    "slotReady": true
+  },
+  "screenshotPrecedesFinalRuntimeObservation": true,
+  "userFeedback": [
+    "Двигается",
+    "Готово",
+    "Вроде все работает"
+  ],
+  "allExtendedManualCasesIndividuallyVerified": false,
+  "hardwareValidated": false
+}
