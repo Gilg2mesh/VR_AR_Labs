@@ -53,3 +53,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Server\Lab5\Start_Serv
 В окремій [перевірці через інтерфейс Meta](Evidence/Lab5/meta/editor-http.json) у **Editor Play Mode** OpenXR, голова й обидва контролери відстежуються; self-test вимкнено. Зафіксовано **14 ray-натискань**, 1 завершення майстра та 1 прийнятий POST: **C C / 16 ГБ / 304,11 с / 0 помилок**. [Кадр Meta](Evidence/Lab5/meta/post-confirmed.jpg) і [серверний запис](Evidence/Lab5/meta/server-session.jsonl) містять відповідну квитанцію. Це керування через інтерфейс Meta з автоматизацією миші; фізичний шолом не тестувався.
 
 ЛР5 розробляється в гілці `lab-5`; для здачі використовується `main` після об'єднання.
+
+## Готова Windows-збірка
+
+У [GitHub Releases](https://github.com/Gilg2mesh/VR_AR_Labs/releases/latest) доступний `VR_AR_Lab5_Windows.zip`. Повністю розпакуйте архів і запустіть `Run_Lab5.cmd`. [Вимоги та порядок запуску](WINDOWS_BUILDS_UK.md).

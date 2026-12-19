@@ -1,0 +1,35 @@
+{
+  "markdown_links_valid": true,
+  "reports_present": 6,
+  "document_page_checks": [
+    {
+      "lab": 1,
+      "unchanged_already_inspected_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "final_pages": 6
+    },
+    {
+      "lab": 4,
+      "unchanged_already_inspected_pages": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "final_pages": 6
+    }
+  ],
+  "lab5_server_start_from_extracted_zip_with_spaces": true,
+  "health": {
+    "service": "lab5",
+    "status": "ok",
+    "apiVersion": 1
+  },
+  "isolated_server_stopped": true
+}

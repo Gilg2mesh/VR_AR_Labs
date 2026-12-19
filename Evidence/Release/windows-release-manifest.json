@@ -1,0 +1,62 @@
+{
+  "platform": "Windows x64",
+  "unity": "6000.7.1f1",
+  "meta_simulator": "207.1",
+  "scope": "Packaging existing validated Players, not a new interactive test.",
+  "archives": [
+    {
+      "lab": 1,
+      "file": "VR_AR_Lab1_Windows.zip",
+      "bytes": 40363122,
+      "sha256": "a93cc08f9c79fc57fe72c4305d7760a9ecc8141df03b2746afc599504c32b922",
+      "files": 194,
+      "crc_passed": true,
+      "file_hashes_passed": true
+    },
+    {
+      "lab": 2,
+      "file": "VR_AR_Lab2_Windows.zip",
+      "bytes": 42539428,
+      "sha256": "e00d127e40e910a80b7d2b62763d8588be6babc34e2e3ee7751c33cc92ed6e3e",
+      "files": 212,
+      "crc_passed": true,
+      "file_hashes_passed": true
+    },
+    {
+      "lab": 3,
+      "file": "VR_AR_Lab3_Windows.zip",
+      "bytes": 42574798,
+      "sha256": "57d68c7e77b99a44a4b25395dba7cd3c8e4d9c2a810de4aa91e69365d1b575bf",
+      "files": 212,
+      "crc_passed": true,
+      "file_hashes_passed": true
+    },
+    {
+      "lab": 4,
+      "file": "VR_AR_Lab4_Windows.zip",
+      "bytes": 42569702,
+      "sha256": "3dd87782694800117f73943a862e8e807a17b1af250d2a2fdb1a641fa8df423b",
+      "files": 214,
+      "crc_passed": true,
+      "file_hashes_passed": true
+    },
+    {
+      "lab": 5,
+      "file": "VR_AR_Lab5_Windows.zip",
+      "bytes": 42804541,
+      "sha256": "ded341feeb760d613ccdc299b972090ea01f8311e6bb6b63a721f7a0443ba064",
+      "files": 218,
+      "crc_passed": true,
+      "file_hashes_passed": true
+    },
+    {
+      "lab": 6,
+      "file": "VR_AR_Lab6_Windows.zip",
+      "bytes": 56782818,
+      "sha256": "6dbcf7f0520d4ea20f02b534c293228c4b32820490036a692af38c740a7bd143",
+      "files": 238,
+      "crc_passed": true,
+      "file_hashes_passed": true
+    }
+  ]
+}

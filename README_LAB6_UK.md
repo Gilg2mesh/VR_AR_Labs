@@ -17,7 +17,7 @@
 
 ## Запуск і демонстрація
 
-Сцена: `Assets/Lab6/Scenes/Lab6_MixedReality.unity`. Меню Unity: **VR Labs → Lab 6 → Open Mixed Reality**. Файл запуску з репозиторію: `Open_Lab6_Simulator.cmd`; він використовує `VRLabs.Editor.Lab6WorkshopBuilder.OpenScene` для відкриття сцени. Файли пакета outputs: `Open_Lab6.cmd`, `Run_Lab6.cmd` і Windows Player `Windows_Lab6/VR_AR_Lab6.exe`; підтверджені нижче runtime-результати стосуються саме Unity Editor.
+Сцена: `Assets/Lab6/Scenes/Lab6_MixedReality.unity`. Меню Unity: **VR Labs → Lab 6 → Open Mixed Reality**. Файл запуску з репозиторію: `Open_Lab6_Simulator.cmd`; він використовує `VRLabs.Editor.Lab6WorkshopBuilder.OpenScene` для відкриття сцени. Готова збірка з `Run_Lab6.cmd` доступна в GitHub Releases; нижче окремо наведено перевірки Unity Editor і Windows Player.
 
 1. Запустити `Open_Lab6_Simulator.cmd`. Якщо цей проєкт уже відкритий в Unity, зберегти зміни й закрити його перед запуском файла. У Meta XR Simulator вибрати **Bedroom**, **Controller** для обох рук, **Point & click ON**, **Compatibility mode ON**, **ISDK pointer offset OFF** та англійську розкладку клавіатури.
 2. Запустити Play Mode. Реалізація завантажує семантичні поверхні й автоматично ставить модель Mainboard + RAM на придатну runtime-поверхню TABLE.
@@ -48,3 +48,7 @@
 Звіт: [Документ](<Reports/Звіт з лабораторної роботи № 6 — Якимов Віктор ІК-32.docx>).
 
 Варіант 6.1 із багатокористувацькою кімнатою Photon не входить до обраного варіанта 6.2.
+
+## Готова Windows-збірка
+
+У [GitHub Releases](https://github.com/Gilg2mesh/VR_AR_Labs/releases/latest) доступний `VR_AR_Lab6_Windows.zip`. Повністю розпакуйте архів і запустіть `Run_Lab6.cmd`. [Вимоги та порядок запуску](WINDOWS_BUILDS_UK.md).
