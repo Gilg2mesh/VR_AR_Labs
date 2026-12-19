@@ -1,0 +1,14 @@
+{
+    "id": "0876d605-9ff2-4e67-8cb1-bd34d072dc82",
+    "startedUtc": "2026-12-19T13:18:20.2306588Z",
+    "completedUtc": "2026-12-19T13:21:55.2407279Z",
+    "durationSeconds": 215.0101894,
+    "errors": 1,
+    "participantName": "JJ",
+    "ramCapacityGb": 64,
+    "quizAnswers": [
+        1,
+        2
+    ],
+    "passed": true
+}
