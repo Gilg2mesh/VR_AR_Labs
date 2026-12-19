@@ -7,6 +7,9 @@
     "com.unity.ugui": "2.7.0",
     "com.unity.collab-proxy": "2.13.6",
     "com.unity.modules.vectorgraphics": "1.0.0",
-    "com.unity.modules.screencapture": "1.0.0"
+    "com.unity.modules.screencapture": "1.0.0",
+    "com.unity.xr.interaction.toolkit": "3.7.0",
+    "com.unity.xr.openxr": "1.19.0",
+    "com.unity.xr.management": "4.7.0"
   }
 }
