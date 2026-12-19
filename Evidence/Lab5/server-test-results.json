@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-19T15:05:55.012Z",
+  "passed": true,
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "durationSeconds": 5.968,
+  "scope": "Real HTTP on 127.0.0.1, isolated temporary JSONL storage; no Unity/Meta input.",
+  "details": "test_accept_idempotency_and_conflict (__main__.HttpTests.test_accept_idempotency_and_conflict) ... ok\ntest_corrupt_storage_is_preserved_and_rejected (__main__.HttpTests.test_corrupt_storage_is_preserved_and_rejected) ... ok\ntest_explicit_negative_routes_and_not_found (__main__.HttpTests.test_explicit_negative_routes_and_not_found) ... ok\ntest_health_and_dynamic_sensors (__main__.HttpTests.test_health_and_dynamic_sensors) ... ok\ntest_invalid_json_utf8_duplicates_and_size (__main__.HttpTests.test_invalid_json_utf8_duplicates_and_size) ... ok\ntest_invalid_types_ranges_and_fields (__main__.HttpTests.test_invalid_types_ranges_and_fields) ... ok\ntest_receipt_survives_restart (__main__.HttpTests.test_receipt_survives_restart) ... ok\ntest_simultaneous_retries_write_once (__main__.HttpTests.test_simultaneous_retries_write_once) ... ok\ntest_slow_route_returns_real_json_after_delay (__main__.HttpTests.test_slow_route_returns_real_json_after_delay) ... ok\ntest_slow_route_times_out_without_breaking_health (__main__.HttpTests.test_slow_route_times_out_without_breaking_health) ... ok\n\n----------------------------------------------------------------------\nRan 10 tests in 5.972s\n\nOK\n"
+}

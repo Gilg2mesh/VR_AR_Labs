@@ -1,0 +1,55 @@
+{
+    "utc": "2026-12-19T14:47:38.2229748Z",
+    "source": "OpenXR / XRHandSubsystem",
+    "lastEvent": "Повзунок пересунуто пальцем",
+    "scene": "Assets/Lab4/Scenes/Lab4_HandWorkshop.unity",
+    "editor": false,
+    "hardwareValidated": false,
+    "programmaticJointFixture": false,
+    "openXR": true,
+    "handSubsystemRunning": true,
+    "leftTracked": true,
+    "rightTracked": true,
+    "leftPinch": false,
+    "rightPinch": false,
+    "leftPoint": true,
+    "rightPoint": true,
+    "leftJoints": 26,
+    "rightJoints": 26,
+    "leftPinches": 28,
+    "rightPinches": 28,
+    "leftPinchDistance": 0.10042218863964081,
+    "rightPinchDistance": 0.11406174302101135,
+    "leftIndex": {
+        "x": -0.7493605613708496,
+        "y": 1.3879224061965942,
+        "z": 0.6420122385025024
+    },
+    "rightIndex": {
+        "x": -0.24373769760131836,
+        "y": 1.3985663652420044,
+        "z": 0.634057879447937
+    },
+    "leftWrist": {
+        "x": -0.8018474578857422,
+        "y": 1.30697500705719,
+        "z": 0.49024921655654907
+    },
+    "rightWrist": {
+        "x": -0.20170731842517853,
+        "y": 1.3069775104522705,
+        "z": 0.4860684871673584
+    },
+    "grabs": 3,
+    "installations": 2,
+    "removals": 1,
+    "buttonPresses": 5,
+    "toggleActivations": 7,
+    "sliderInteractions": 3,
+    "powerIsolated": true,
+    "sliderMoved": true,
+    "socketOccupied": true,
+    "completed": true,
+    "sliderValue": 0.4301832318305969,
+    "durationSeconds": 1024.177490234375
+}
