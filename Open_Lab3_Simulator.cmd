@@ -21,6 +21,6 @@ if exist "%~dp0Temp\UnityLockfile" (
 rem This override is inherited only by the new Editor process; system settings are unchanged.
 set "XR_RUNTIME_JSON=%META_SIM%\meta_openxr_simulator.json"
 start "" "%META_SIM%\MetaXRSimulator.exe"
-start "" "%UNITY_EDITOR%" -force-d3d11 -projectPath "%~dp0." -openfile "%~dp0Assets\Lab3\Scenes\Lab3_SpatialUI.unity"
+start "" "%UNITY_EDITOR%" -force-d3d11 -projectPath "%~dp0." -executeMethod VRLabs.Editor.Lab3WorkshopBuilder.OpenScene
 echo Select Bedroom and Controller for both hands in Meta XR Simulator, then press Play in Unity.
 endlocal
