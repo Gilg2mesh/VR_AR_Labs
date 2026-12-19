@@ -1,0 +1,197 @@
+{
+    "utc": "2026-12-19T13:22:15.1348001Z",
+    "scope": "Passive UI events from this session; automated fixture is separate; physical headset not tested",
+    "lastControl": "NextButton",
+    "stage": "Result",
+    "editor": true,
+    "openXRActive": true,
+    "headTracked": true,
+    "leftTracked": true,
+    "rightTracked": true,
+    "panelOpen": true,
+    "hardwareValidated": false,
+    "rayClicks": 19,
+    "pokeClicks": 0,
+    "mouseClicks": 0,
+    "drags": 0,
+    "menuOpens": 1,
+    "cardsShown": 0,
+    "formEvents": {
+        "nameEdits": 2,
+        "toggleChanges": 6,
+        "sliderChanges": 1,
+        "answerChanges": 2,
+        "keyboardPresses": 2,
+        "nextClicks": 4,
+        "backClicks": 0,
+        "restarts": 0,
+        "saveClicks": 1,
+        "resetClicks": 0,
+        "validationFailures": 1,
+        "completions": 1
+    },
+    "result": {
+        "id": "0876d605-9ff2-4e67-8cb1-bd34d072dc82",
+        "startedUtc": "2026-12-19T13:18:20.2306588Z",
+        "completedUtc": "2026-12-19T13:21:55.2407279Z",
+        "durationSeconds": 215.0101894,
+        "errors": 1,
+        "participantName": "JJ",
+        "ramCapacityGb": 64,
+        "quizAnswers": [
+            1,
+            2
+        ],
+        "passed": true
+    },
+    "ramCapacityGb": 64,
+    "menu": {
+        "name": "Menu/Toggle",
+        "phase": "Waiting",
+        "activeControl": "",
+        "readError": "",
+        "exists": true,
+        "enabled": true,
+        "pressed": false,
+        "everPressed": false,
+        "controlCount": 3,
+        "pressEdges": 0,
+        "value": 0.0,
+        "controlPaths": [
+            "/OculusTouchControllerOpenXR/menu",
+            "/OculusTouchControllerOpenXR1/primarybutton",
+            "/Keyboard/f1"
+        ]
+    },
+    "uiRays": [
+        {
+            "name": "Left UI Ray",
+            "uiHit": "Background",
+            "pressSource": "InputActionReference",
+            "active": true,
+            "uiEnabled": true,
+            "readerPressed": false,
+            "hasUiHit": true,
+            "positionActionEnabled": true,
+            "rotationActionEnabled": true,
+            "positionControlCount": 1,
+            "rotationControlCount": 1,
+            "position": {
+                "x": -0.29100000858306885,
+                "y": 1.4001399278640747,
+                "z": -2.5
+            },
+            "forward": {
+                "x": 0.08715569972991943,
+                "y": 0.0,
+                "z": 0.9961947202682495
+            },
+            "positionActionValue": {
+                "x": -0.29100000858306885,
+                "y": 1.4001399278640747,
+                "z": 0.5
+            },
+            "rotationActionValue": {
+                "x": 0.0,
+                "y": 0.043619364500045776,
+                "z": 0.0,
+                "w": 0.9990482330322266
+            },
+            "uiHitDistance": 0.35133683681488037,
+            "press": {
+                "name": "LeftAim/Press",
+                "phase": "Waiting",
+                "activeControl": "",
+                "readError": "",
+                "exists": true,
+                "enabled": true,
+                "pressed": false,
+                "everPressed": true,
+                "controlCount": 1,
+                "pressEdges": 20,
+                "value": 0.0,
+                "controlPaths": [
+                    "/OculusTouchControllerOpenXR/triggerpressed"
+                ]
+            }
+        },
+        {
+            "name": "Right UI Ray",
+            "uiHit": "NextButton",
+            "pressSource": "InputActionReference",
+            "active": true,
+            "uiEnabled": true,
+            "readerPressed": false,
+            "hasUiHit": true,
+            "positionActionEnabled": true,
+            "rotationActionEnabled": true,
+            "positionControlCount": 1,
+            "rotationControlCount": 1,
+            "position": {
+                "x": 0.12309474498033524,
+                "y": 1.5589942932128906,
+                "z": -2.6960091590881348
+            },
+            "forward": {
+                "x": 0.357867956161499,
+                "y": -0.38750961422920227,
+                "z": 0.8495686054229736
+            },
+            "positionActionValue": {
+                "x": 0.12309474498033524,
+                "y": 1.5589942932128906,
+                "z": 0.30399081110954285
+            },
+            "rotationActionValue": {
+                "x": 0.19978412985801697,
+                "y": 0.1878882795572281,
+                "z": -0.008722763508558273,
+                "w": 0.9616174697875977
+            },
+            "uiHitDistance": 0.6426898241043091,
+            "press": {
+                "name": "RightAim/Press",
+                "phase": "Waiting",
+                "activeControl": "",
+                "readError": "",
+                "exists": true,
+                "enabled": true,
+                "pressed": false,
+                "everPressed": true,
+                "controlCount": 1,
+                "pressEdges": 20,
+                "value": 0.0,
+                "controlPaths": [
+                    "/OculusTouchControllerOpenXR1/triggerpressed"
+                ]
+            }
+        }
+    ],
+    "leftRaw": {
+        "deviceName": "Oculus Touch Controller OpenXR",
+        "valid": true,
+        "triggerButton": false,
+        "primaryButton": false,
+        "menuButton": false,
+        "everTrigger": true,
+        "everPrimary": false,
+        "everMenu": false,
+        "trigger": 0.0
+    },
+    "rightRaw": {
+        "deviceName": "Oculus Touch Controller OpenXR",
+        "valid": true,
+        "triggerButton": false,
+        "primaryButton": false,
+        "menuButton": false,
+        "everTrigger": true,
+        "everPrimary": false,
+        "everMenu": false,
+        "trigger": 0.0
+    },
+    "inputSystemDevices": [
+        "HeadTrackingOpenXR | layout=XRInputV1::OpenXR::HeadTrackingOpenXR | usages=",
+        "OculusTouchControllerOpenXR | layout=XRInputV1::Oculus::OculusTouchControllerOpenXR | usages=LeftHand",
+        "OculusTouchControllerOpenXR1 | layout=XRInputV1::Oculus::OculusTouchControllerOpenXR | usages=RightHand"
+    ]
+}
