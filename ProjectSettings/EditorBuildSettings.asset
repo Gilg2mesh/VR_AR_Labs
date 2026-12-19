@@ -14,6 +14,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Lab3/Scenes/Lab3_SpatialUI.unity
     guid: f07357b0ce0766f4fada651739ce3b23
+  - enabled: 1
+    path: Assets/Lab4/Scenes/Lab4_HandWorkshop.unity
+    guid: 5bb36eb301e05a345b222a2ade5ac529
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 5e4deb387c8e7414dbf318ac248e0e28, type: 2}
