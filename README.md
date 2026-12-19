@@ -9,7 +9,7 @@
 | ЛР3 — просторовий UI та покрокова форма | Реалізована; 90 автоматичних перевірок пройшли. Перевірка через інтерфейс Meta в Editor Play Mode завершила форму: 19 ray-кліків, введення, toggles, RAM 64 ГБ і збережений результат | [Запуск і керування](README_LAB3_UK.md), [результати перевірки](VALIDATION_LAB3.md) |
 | ЛР4 — Hand Tracking, щипок і фізичний дотик пальцем | Реалізована; 47 автоперевірок. Після звіту підтверджено повний цикл через Meta та збережений результат | [Запуск і керування](README_LAB4_UK.md), [результати перевірки](VALIDATION_LAB4.md) |
 | ЛР5 — REST API та телеметрія | Реалізована; по 31 HTTP/UI-перевірці в Unity Editor та Windows Player, 10 серверних тестів. Форма пройдена через Meta в Editor: 14 ray-кліків, POST прийнято, квитанція збігається із серверним записом | [Запуск і керування](README_LAB5_UK.md), [результати перевірки](VALIDATION_LAB5.md) |
-| ЛР6 — Photon або MR | Ще не реалізована | — |
+| ЛР6.2 — Mixed Reality | Реалізована; 61/61 перевірка двох Editor Play-сеансів із Meta: Floor/Wall/Table, об’єкт на столі, native Save/Restore того самого Spatial Anchor з активним tracking. Окремо підтверджено Restore у Windows Player | [Запуск і керування](README_LAB6_UK.md), [результати перевірки](VALIDATION_LAB6.md) |
 
 Для ЛР2 запустіть `Open_Lab2_Simulator.cmd`, виберіть **Bedroom** у Meta XR Simulator та натисніть **Play** у Unity. Потрібен встановлений офіційний **Meta XR Simulator 207.1**.
 

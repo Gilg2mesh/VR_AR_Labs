@@ -20,6 +20,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Lab5/Scenes/Lab5_NetworkWorkshop.unity
     guid: d39efdf5eaaa977469b16b33eb328b64
+  - enabled: 1
+    path: Assets/Lab6/Scenes/Lab6_MixedReality.unity
+    guid: a3638f7515054e847b09696574f008b7
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 5e4deb387c8e7414dbf318ac248e0e28, type: 2}

@@ -17,3 +17,12 @@
 *.log
 *.opendb
 *.VC.db
+__pycache__/
+*.pyc
+
+# Machine-local Meta developer tools; generated automatically, never distribute.
+/Assets/Resources/DevAgentSettings.asset
+/Assets/Resources/DevAgentSettings.asset.meta
+/Assets/Resources/OVRPlatformToolSettings.asset
+/Assets/Resources/OVRPlatformToolSettings.asset.meta
+/RuntimeActionBindings.json

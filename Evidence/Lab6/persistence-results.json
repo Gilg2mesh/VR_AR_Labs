@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "verifiedUtc": "2026-12-19T16:21:46.901599+00:00",
+  "scope": "Consistency of supplied Lab6Experience runtime observations from two Play runs; not hardware validation or provenance verification.",
+  "saveObservation": "Evidence/Lab6/meta/save.json",
+  "restoreObservation": "Evidence/Lab6/meta/restore.json",
+  "passed": true,
+  "totalChecks": 61,
+  "passedChecks": 61,
+  "failedChecks": 0,
+  "thresholds": {
+    "surfaceGapMeters": 0.002,
+    "surfaceGapToleranceMeters": 0.005,
+    "anchorPositionToleranceMeters": 0.02,
+    "anchorRotationToleranceDegrees": 2.0
+  },
+  "metrics": {
+    "anchorInTablePositionErrorMeters": 0.0,
+    "anchorInTableRotationErrorDegrees": 1.7075472925031877e-06
+  },
+  "checks": [
+    {
+      "name": "save.read_json",
+      "passed": true,
+      "detail": "Evidence/Lab6/meta/save.json"
+    },
+    {
+      "name": "restore.read_json",
+      "passed": true,
+      "detail": "Evidence/Lab6/meta/restore.json"
+    },
+    {
+      "name": "save.xrReady",
+      "passed": true,
+      "detail": "xrReady=True"
+    },
+    {
+      "name": "save.headTracked",
+      "passed": true,
+      "detail": "headTracked=True"
+    },
+    {
+      "name": "save.leftTracked",
+      "passed": true,
+      "detail": "leftTracked=True"
+    },
+    {
+      "name": "save.rightTracked",
+      "passed": true,
+      "detail": "rightTracked=True"
+    },
+    {
+      "name": "save.passthroughSupported",
+      "passed": true,
+      "detail": "passthroughSupported=True"
+    },
+    {
+      "name": "save.passthroughInitialized",
+      "passed": true,
+      "detail": "passthroughInitialized=True"
+    },
+    {
+      "name": "save.passthroughExtensionEnabled",
+      "passed": true,
+      "detail": "passthroughExtensionEnabled=True"
+    },
+    {
+      "name": "save.passthroughResumes",
+      "passed": true,
+      "detail": "passthroughResumes=1"
+    },
+    {
+      "name": "save.rooms",
+      "passed": true,
+      "detail": "rooms=1"
+    },
+    {
+      "name": "save.floors",
+      "passed": true,
+      "detail": "floors=1"
+    },
+    {
+      "name": "save.walls",
+      "passed": true,
+      "detail": "walls=8"
+    },
+    {
+      "name": "save.tables",
+      "passed": true,
+      "detail": "tables=1"
+    },
+    {
+      "name": "save.runtimeAnchors",
+      "passed": true,
+      "detail": "runtimeAnchors=27"
+    },
+    {
+      "name": "save.no_invalid_runtime_handles",
+      "passed": true,
+      "detail": "invalidHandles=0"
+    },
+    {
+      "name": "save.runtime_anchor_diagnostics",
+      "passed": true,
+      "detail": "Valid runtime handles with nonzero anchor/room UUIDs: 27; reported entries: 27"
+    },
+    {
+      "name": "save.runtime_anchor_count_supported",
+      "passed": true,
+      "detail": "runtimeAnchors=27; valid diagnostics=27"
+    },
+    {
+      "name": "save.runtime_semantic_surfaces",
+      "passed": true,
+      "detail": "Runtime semantic labels: BED, CEILING, DOOR_FRAME, FLOOR, GLOBAL_MESH, LAMP, OTHER, STORAGE, TABLE, UNKNOWN, WALL_FACE, WINDOW_FRAME"
+    },
+    {
+      "name": "save.selected_table_is_runtime_anchor",
+      "passed": true,
+      "detail": "tableUuid='f87bd060-5cad-4586-9e0b-6e18c611340d'"
+    },
+    {
+      "name": "save.objectPlaced",
+      "passed": true,
+      "detail": "objectPlaced=True"
+    },
+    {
+      "name": "save.anchorCreated",
+      "passed": true,
+      "detail": "anchorCreated=True"
+    },
+    {
+      "name": "save.anchorLocalized",
+      "passed": true,
+      "detail": "anchorLocalized=True"
+    },
+    {
+      "name": "save.anchorTracked",
+      "passed": true,
+      "detail": "anchorTracked=True"
+    },
+    {
+      "name": "save.object_on_table_surface",
+      "passed": true,
+      "detail": "surfaceGapMeters=0.0020000154618173838; required 0.002 +/- 0.005 m"
+    },
+    {
+      "name": "save.valid_saved_uuid",
+      "passed": true,
+      "detail": "savedUuid='ad9a350a-ea4e-c54f-b9a6-9a08e23d3e7e'"
+    },
+    {
+      "name": "save.valid_anchor_in_table_position",
+      "passed": true,
+      "detail": "anchorInTable={'x': 0.0, 'y': -0.036241352558135986, 'z': 0.39715147018432617}"
+    },
+    {
+      "name": "save.valid_anchor_in_table_rotation",
+      "passed": true,
+      "detail": "anchorRotationInTable={'x': 0.5236833691596985, 'y': 0.4751376807689667, 'z': 0.4751376807689667, 'w': 0.5236833691596985}"
+    },
+    {
+      "name": "restore.xrReady",
+      "passed": true,
+      "detail": "xrReady=True"
+    },
+    {
+      "name": "restore.headTracked",
+      "passed": true,
+      "detail": "headTracked=True"
+    },
+    {
+      "name": "restore.leftTracked",
+      "passed": true,
+      "detail": "leftTracked=True"
+    },
+    {
+      "name": "restore.rightTracked",
+      "passed": true,
+      "detail": "rightTracked=True"
+    },
+    {
+      "name": "restore.passthroughSupported",
+      "passed": true,
+      "detail": "passthroughSupported=True"
+    },
+    {
+      "name": "restore.passthroughInitialized",
+      "passed": true,
+      "detail": "passthroughInitialized=True"
+    },
+    {
+      "name": "restore.passthroughExtensionEnabled",
+      "passed": true,
+      "detail": "passthroughExtensionEnabled=True"
+    },
+    {
+      "name": "restore.passthroughResumes",
+      "passed": true,
+      "detail": "passthroughResumes=2"
+    },
+    {
+      "name": "restore.rooms",
+      "passed": true,
+      "detail": "rooms=1"
+    },
+    {
+      "name": "restore.floors",
+      "passed": true,
+      "detail": "floors=1"
+    },
+    {
+      "name": "restore.walls",
+      "passed": true,
+      "detail": "walls=8"
+    },
+    {
+      "name": "restore.tables",
+      "passed": true,
+      "detail": "tables=1"
+    },
+    {
+      "name": "restore.runtimeAnchors",
+      "passed": true,
+      "detail": "runtimeAnchors=27"
+    },
+    {
+      "name": "restore.no_invalid_runtime_handles",
+      "passed": true,
+      "detail": "invalidHandles=0"
+    },
+    {
+      "name": "restore.runtime_anchor_diagnostics",
+      "passed": true,
+      "detail": "Valid runtime handles with nonzero anchor/room UUIDs: 27; reported entries: 27"
+    },
+    {
+      "name": "restore.runtime_anchor_count_supported",
+      "passed": true,
+      "detail": "runtimeAnchors=27; valid diagnostics=27"
+    },
+    {
+      "name": "restore.runtime_semantic_surfaces",
+      "passed": true,
+      "detail": "Runtime semantic labels: BED, CEILING, DOOR_FRAME, FLOOR, GLOBAL_MESH, LAMP, OTHER, STORAGE, TABLE, UNKNOWN, WALL_FACE, WINDOW_FRAME"
+    },
+    {
+      "name": "restore.selected_table_is_runtime_anchor",
+      "passed": true,
+      "detail": "tableUuid='f87bd060-5cad-4586-9e0b-6e18c611340d'"
+    },
+    {
+      "name": "restore.objectPlaced",
+      "passed": true,
+      "detail": "objectPlaced=True"
+    },
+    {
+      "name": "restore.anchorCreated",
+      "passed": true,
+      "detail": "anchorCreated=True"
+    },
+    {
+      "name": "restore.anchorLocalized",
+      "passed": true,
+      "detail": "anchorLocalized=True"
+    },
+    {
+      "name": "restore.anchorTracked",
+      "passed": true,
+      "detail": "anchorTracked=True"
+    },
+    {
+      "name": "restore.object_on_table_surface",
+      "passed": true,
+      "detail": "surfaceGapMeters=0.0020000154618173838; required 0.002 +/- 0.005 m"
+    },
+    {
+      "name": "restore.valid_saved_uuid",
+      "passed": true,
+      "detail": "savedUuid='ad9a350a-ea4e-c54f-b9a6-9a08e23d3e7e'"
+    },
+    {
+      "name": "restore.valid_anchor_in_table_position",
+      "passed": true,
+      "detail": "anchorInTable={'x': 0.0, 'y': -0.036241352558135986, 'z': 0.39715147018432617}"
+    },
+    {
+      "name": "restore.valid_anchor_in_table_rotation",
+      "passed": true,
+      "detail": "anchorRotationInTable={'x': 0.5236833691596985, 'y': 0.4751376807689667, 'z': 0.4751376807689667, 'w': 0.5236833691596985}"
+    },
+    {
+      "name": "two_distinct_play_runs",
+      "passed": true,
+      "detail": "save runId='995e2adc-a7bc-4cee-abaf-e6fac76f61ef'; restore runId='c1d884c2-f7a7-48e0-b5ef-743bdcc3aa6d'"
+    },
+    {
+      "name": "first_run_saved",
+      "passed": true,
+      "detail": "anchorState='Saved'; saves=1"
+    },
+    {
+      "name": "second_run_restored",
+      "passed": true,
+      "detail": "restored=True; anchorState='Restored'; loads=1"
+    },
+    {
+      "name": "same_saved_anchor_uuid",
+      "passed": true,
+      "detail": "save='ad9a350a-ea4e-c54f-b9a6-9a08e23d3e7e'; restore='ad9a350a-ea4e-c54f-b9a6-9a08e23d3e7e'"
+    },
+    {
+      "name": "same_selected_table_uuid",
+      "passed": true,
+      "detail": "save='f87bd060-5cad-4586-9e0b-6e18c611340d'; restore='f87bd060-5cad-4586-9e0b-6e18c611340d'"
+    },
+    {
+      "name": "anchor_in_table_position_agrees",
+      "passed": true,
+      "detail": "position error=0 m; maximum 0.02 m"
+    },
+    {
+      "name": "anchor_in_table_rotation_agrees",
+      "passed": true,
+      "detail": "rotation error=1.70754729e-06 degrees; maximum 2 degrees"
+    }
+  ]
+}

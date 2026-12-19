@@ -12,6 +12,20 @@
     "com.unity.xr.openxr": "1.19.0",
     "com.unity.xr.management": "4.7.0",
     "com.unity.xr.hands": "1.10.0",
-    "com.unity.modules.unitywebrequest": "1.0.0"
-  }
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.meta.xr.sdk.core": "210.0.0",
+    "com.meta.xr.mrutilitykit": "210.0.0",
+    "com.unity.modules.assetbundle": "1.0.0",
+    "com.unity.modules.physics2d": "1.0.0",
+    "com.unity.modules.particlesystem": "1.0.0"
+  },
+  "scopedRegistries": [
+    {
+      "name": "Meta XR",
+      "url": "https://npm.developer.oculus.com",
+      "scopes": [
+        "com.meta.xr"
+      ]
+    }
+  ]
 }

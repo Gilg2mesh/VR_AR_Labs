@@ -1,0 +1,249 @@
+{
+    "utc": "2026-12-19T16:21:46.5020301Z",
+    "runId": "c1d884c2-f7a7-48e0-b5ef-743bdcc3aa6d",
+    "source": "Meta runtime: MRUK LoadSceneFromDevice + OVRSpatialAnchor",
+    "bootstrap": "OpenXR / Meta XR активні",
+    "roomStatus": "Кімнат: 1; Floor: 1; Wall: 8; Table: 1. Стіл знайдено через Meta Scene API.",
+    "tableUuid": "f87bd060-5cad-4586-9e0b-6e18c611340d",
+    "anchorState": "Restored",
+    "anchorStatus": "Якір відновлено з Meta за тим самим UUID: ad9a350a-ea4e-c54f-b9a6-9a08e23d3e7e",
+    "savedUuid": "ad9a350a-ea4e-c54f-b9a6-9a08e23d3e7e",
+    "storagePath": "%USERPROFILE%/AppData/LocalLow/VR Labs/PC Assembly Workshop - Lab 6 Mixed Reality/Lab6/anchor.json",
+    "editor": true,
+    "xrReady": true,
+    "passthroughInitialized": true,
+    "passthroughSupported": true,
+    "passthroughExtensionEnabled": true,
+    "headTracked": true,
+    "leftTracked": true,
+    "rightTracked": true,
+    "objectPlaced": true,
+    "anchorCreated": true,
+    "anchorLocalized": true,
+    "anchorTracked": true,
+    "restored": true,
+    "rooms": 1,
+    "floors": 1,
+    "walls": 8,
+    "tables": 1,
+    "runtimeAnchors": 27,
+    "invalidHandles": 0,
+    "saves": 0,
+    "loads": 1,
+    "erases": 0,
+    "rayClicks": 0,
+    "mouseClicks": 0,
+    "passthroughResumes": 2,
+    "tablePosition": {
+        "x": 2.1680002212524414,
+        "y": 0.7381514310836792,
+        "z": 0.17124149203300476
+    },
+    "tableNormal": {
+        "x": 0.0,
+        "y": 1.0,
+        "z": -1.1920927533992653e-7
+    },
+    "objectPosition": {
+        "x": 2.1680002212524414,
+        "y": 0.7401514649391174,
+        "z": 0.17124149203300476
+    },
+    "anchorPosition": {
+        "x": 2.1680002212524414,
+        "y": 1.1381514072418213,
+        "z": 0.2112414836883545
+    },
+    "anchorInTable": {
+        "x": 0.0,
+        "y": -0.036241352558135986,
+        "z": 0.39715147018432617
+    },
+    "tableRotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "w": 1.0
+    },
+    "anchorRotation": {
+        "x": 0.0,
+        "y": 0.671946108341217,
+        "z": 0.0,
+        "w": 0.740600049495697
+    },
+    "anchorRotationInTable": {
+        "x": 0.5236833691596985,
+        "y": 0.4751376807689667,
+        "z": 0.4751376807689667,
+        "w": 0.5236833691596985
+    },
+    "tableSize": {
+        "x": 2.0842864513397217,
+        "y": 0.8691230416297913
+    },
+    "surfaceGapMeters": 0.0020000154618173838,
+    "sceneAnchors": [
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "b50641ff-ce88-4f9d-b1a2-cbee58412fe7",
+            "labels": "WALL_FACE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "4071e1ac-db5b-4d17-b4dd-87bd35cd7644",
+            "labels": "WALL_FACE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "02130eb8-6b62-4b92-b8a1-ef1330803ef0",
+            "labels": "FLOOR",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "9717829b-c3b1-4140-87a1-f9f77c37929f",
+            "labels": "WALL_FACE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "a7a41bcd-1098-4572-8e75-980b10e72993",
+            "labels": "WALL_FACE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "e12057f6-9946-4f86-a5ce-f184af268a94",
+            "labels": "WALL_FACE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "99b0dc6b-0da4-4fbb-9f64-c0e8baa77c6a",
+            "labels": "WALL_FACE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "d96e84ac-130d-413b-bd85-24b3b15e2c67",
+            "labels": "WALL_FACE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "d56b4943-ebea-4353-9d5a-f1bd40c30585",
+            "labels": "WINDOW_FRAME",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "6e2e3707-0956-4506-b079-7f80e75c229c",
+            "labels": "GLOBAL_MESH",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "41c8ec0b-41de-4132-943d-20d211e9f40b",
+            "labels": "WALL_FACE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "0f80af8b-efe3-4454-8839-d59d9b43819b",
+            "labels": "WINDOW_FRAME",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "9213ee40-767d-4233-9a13-ce711b0076fb",
+            "labels": "CEILING",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "48e703a8-eff1-449f-8318-67b9a3a3344a",
+            "labels": "OTHER",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "8353138d-c7f4-47de-9253-a3f81a46bb3f",
+            "labels": "DOOR_FRAME",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "88396205-8718-4d15-8c2b-f0dfb275525f",
+            "labels": "OTHER",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "f87bd060-5cad-4586-9e0b-6e18c611340d",
+            "labels": "TABLE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "a98ab051-9d66-4466-b005-7d5e6130909f",
+            "labels": "LAMP",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "ef1c2458-fe9e-46ae-b707-0464bce3f942",
+            "labels": "LAMP",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "a324b718-5c58-4a82-a91c-b901eb743d33",
+            "labels": "UNKNOWN",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "6e73e944-2aa3-434c-b040-d8f5a44cdc3d",
+            "labels": "OTHER",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "a1bdd1d4-8b36-46c6-a916-aa7ed98645c1",
+            "labels": "BED",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "95d1025c-c856-4c29-9555-8d89d327d923",
+            "labels": "STORAGE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "cfb441d3-392d-4ba9-a79e-1a056ad227fb",
+            "labels": "STORAGE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "32a4d64a-5eb0-4378-b5b4-9c8c64b87aef",
+            "labels": "STORAGE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "81132377-35af-4ede-8d28-eefe279cf48e",
+            "labels": "STORAGE",
+            "hasValidHandle": true
+        },
+        {
+            "roomUuid": "1c40b878-eb4f-4000-8ba5-65d9ac98d5ab",
+            "uuid": "0ab90473-defd-4f9c-8940-36cb1ac60764",
+            "labels": "LAMP",
+            "hasValidHandle": true
+        }
+    ]
+}
