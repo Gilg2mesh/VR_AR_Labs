@@ -59,7 +59,7 @@ namespace VRLabs
 
         private void OnTriggerStay(Collider other)
         {
-            // A kinematic held item may enter first and only be released on a later frame.
+            // A held item may enter first and only be released on a later frame.
             if (!IsOccupied) TryInstall(other.GetComponentInParent<LabPart>());
         }
 
