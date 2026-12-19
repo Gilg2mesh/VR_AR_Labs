@@ -1,0 +1,78 @@
+{
+    "version": 1,
+    "name": "Lab4_Head",
+    "maps": [
+        {
+            "name": "Head",
+            "id": "a49d17f0-a49c-41fd-af49-093cf6f994fb",
+            "actions": [
+                {
+                    "name": "Position",
+                    "type": "Value",
+                    "id": "8a4b10a7-333c-48de-ae67-eb25faaf0d12",
+                    "expectedControlType": "Vector3",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                },
+                {
+                    "name": "Rotation",
+                    "type": "Value",
+                    "id": "09ee9e17-b3d4-45b1-af5b-f40c517f31f6",
+                    "expectedControlType": "Quaternion",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                },
+                {
+                    "name": "TrackingState",
+                    "type": "Value",
+                    "id": "89b86669-83a8-49f6-a8d2-48221000769a",
+                    "expectedControlType": "Integer",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "4c738e85-d3c7-40c9-9194-3af1d6f6d3ba",
+                    "path": "<XRHMD>/centerEyePosition",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Position",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "d5a8d332-c16f-4693-a595-d3eb77bb6a06",
+                    "path": "<XRHMD>/centerEyeRotation",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Rotation",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "aae23585-69bc-47ba-9ff6-cee7db119e35",
+                    "path": "<XRHMD>/trackingState",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "TrackingState",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

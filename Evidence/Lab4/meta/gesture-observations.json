@@ -1,0 +1,57 @@
+[
+  {
+    "utc": "2026-12-19T14:32:59.1528247Z",
+    "source": "OpenXR / XRHandSubsystem",
+    "lastEvent": "Оберіть Hand для обох рук у Meta XR Simulator",
+    "scene": "Assets/Lab4/Scenes/Lab4_HandWorkshop.unity",
+    "editor": false,
+    "hardwareValidated": false,
+    "programmaticJointFixture": false,
+    "openXR": true,
+    "handSubsystemRunning": true,
+    "leftTracked": true,
+    "rightTracked": true,
+    "leftPinch": false,
+    "rightPinch": false,
+    "leftPoint": true,
+    "rightPoint": true,
+    "leftJoints": 26,
+    "rightJoints": 26,
+    "leftPinches": 1,
+    "rightPinches": 1,
+    "leftPinchDistance": 0.1003900021314621,
+    "rightPinchDistance": 0.1140250563621521,
+    "leftIndex": {
+      "x": -0.2485906481742859,
+      "y": 1.531221866607666,
+      "z": 0.11160874366760254
+    },
+    "rightIndex": {
+      "x": 0.25695106387138367,
+      "y": 1.5394814014434814,
+      "z": 0.10357165336608887
+    },
+    "leftWrist": {
+      "x": -0.30000001192092896,
+      "y": 1.399999976158142,
+      "z": 0.0
+    },
+    "rightWrist": {
+      "x": 0.30000001192092896,
+      "y": 1.399999976158142,
+      "z": 0.0
+    },
+    "grabs": 0,
+    "installations": 0,
+    "removals": 0,
+    "buttonPresses": 0,
+    "toggleActivations": 0,
+    "sliderInteractions": 0,
+    "powerIsolated": false,
+    "sliderMoved": false,
+    "socketOccupied": false,
+    "completed": false,
+    "sliderValue": 0.5,
+    "durationSeconds": 145.107421875
+  }
+]
