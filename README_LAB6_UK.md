@@ -1,6 +1,6 @@
 # Лабораторна робота № 6 — варіант 6.2, змішана реальність
 
-Реалізовано варіант **6.2 «Змішана реальність»**: синтетичну кімнату Meta XR Simulator, семантичні поверхні, цифровий об’єкт на столі та інформаційне вікно з просторовим якорем. У двох окремих Unity Editor Play-сеансах підтверджено збереження й відновлення того самого UUID; **61 із 61 перевірки** runtime-спостережень пройдено.
+Для ЛР6 обрано варіант **6.2 «Змішана реальність»**. У синтетичній кімнаті Meta XR Simulator визначаються підлога, стіни й стіл. На столі розміщується цифровий об'єкт, а поруч — інформаційна панель із просторовим якорем. Якір збережено й відновлено в іншому Unity Editor Play-сеансі з тим самим UUID. Порівняння даних цих запусків пройшло **61 із 61 перевірки**.
 
 ## Вимоги
 
@@ -13,11 +13,11 @@
 | Local Persistence | Збереження якоря та відновлення того самого збереженого якоря після зупинки й повторного запуску Play Mode. |
 | Перевірка без шолома | Окремий сеанс Unity Editor з кімнатою Meta XR Simulator; програмний автотест описується окремо. |
 
-Перевірене середовище: Unity **6000.7.1f1**, Meta XR Core SDK **210.0.0**, MR Utility Kit **210.0.0** з офіційного реєстру `https://npm.developer.oculus.com`, Meta XR Simulator **207.1**. Фізичний VR-шолом не перевірявся.
+Для роботи використано Unity **6000.7.1f1**, Meta XR Core SDK **210.0.0**, MR Utility Kit **210.0.0** з офіційного реєстру `https://npm.developer.oculus.com` і Meta XR Simulator **207.1**. Перевірка проводилася без фізичного VR-шолома.
 
 ## Запуск і демонстрація
 
-Сцена: `Assets/Lab6/Scenes/Lab6_MixedReality.unity`. Меню Unity: **VR Labs → Lab 6 → Open Mixed Reality**. Файл запуску з репозиторію: `Open_Lab6_Simulator.cmd`; він використовує `VRLabs.Editor.Lab6WorkshopBuilder.OpenScene` для відкриття сцени. Готова збірка з `Run_Lab6.cmd` доступна в GitHub Releases; нижче окремо наведено перевірки Unity Editor і Windows Player.
+Сцена: `Assets/Lab6/Scenes/Lab6_MixedReality.unity`. Її можна відкрити через **VR Labs → Lab 6 → Open Mixed Reality** або файл `Open_Lab6_Simulator.cmd`, який викликає `VRLabs.Editor.Lab6WorkshopBuilder.OpenScene`. Для готової Windows-збірки в GitHub Releases є `Run_Lab6.cmd`. Результати запусків Editor і Player наведено нижче.
 
 1. Запустити `Open_Lab6_Simulator.cmd`. Якщо цей проєкт уже відкритий в Unity, зберегти зміни й закрити його перед запуском файла. У Meta XR Simulator вибрати **Bedroom**, **Controller** для обох рук, **Point & click ON**, **Compatibility mode ON**, **ISDK pointer offset OFF** та англійську розкладку клавіатури.
 2. Запустити Play Mode. Реалізація завантажує семантичні поверхні й автоматично ставить модель Mainboard + RAM на придатну runtime-поверхню TABLE.
@@ -33,21 +33,21 @@
 | «Відновити» | Запросити завантаження збереженого якоря. |
 | «Видалити якір» | Видалити збережений якір; не використовувати між двома сеансами перевірки відновлення. |
 
-Напис **«XR Simulator runtime disabled»** у верхній частині Meta позначає глобальний runtime override. Launcher задає `XR_RUNTIME_JSON` тільки для нових процесів Unity/Meta, тому проєкт може працювати із симулятором за цього напису. У перевірених сеансах OpenXR, passthrough, голова та обидва контролери були активні; це підтверджено runtime-даними.
+Файл запуску задає `XR_RUNTIME_JSON` для нових процесів Unity/Meta. Тому напис **«XR Simulator runtime disabled»**, який стосується глобального runtime override, може залишатися під час роботи проєкту. У перевірених запусках працювали OpenXR, passthrough і трекінг голови та обох контролерів.
 
-Перевірка збереження має використовувати дві окремі сесії Play Mode. Збережені лише координати Transform у JSON без збереження та повторного завантаження Spatial Anchor не підтверджують вимогу про просторові якорі.
+Для перевірки потрібно зупинити й повторно запустити Play Mode. У роботі зберігається та завантажується сам Spatial Anchor; одного запису координат Transform у JSON для цього недостатньо.
 
 ## Стан перевірки
 
-Зафіксовано **1 Floor, 8 Wall, 1 Table**, 27 runtime-якорів і 0 недійсних handles. Mainboard + RAM розміщено приблизно на 2 мм над поверхнею. Якір `ad9a350a-ea4e-c54f-b9a6-9a08e23d3e7e` відновлено в іншому Play-сеансі з `anchorTracked=true`; похибка позиції відносно того самого стола — 0 м, орієнтації — близько 0°.
+Симулятор повернув **1 Floor, 8 Wall, 1 Table** та 27 runtime-якорів; недійсних handles — 0. Mainboard + RAM розміщено приблизно на 2 мм над столом. В іншому Play-сеансі відновився якір `ad9a350a-ea4e-c54f-b9a6-9a08e23d3e7e` зі станом `anchorTracked=true`. Відносно того самого стола похибка позиції становила 0 м, орієнтації — близько 0°.
 
-Докази: [перший сеанс — Save](Evidence/Lab6/meta/save.json), [другий сеанс — Restore](Evidence/Lab6/meta/restore.json), [локальний UUID-запис](Evidence/Lab6/meta/uuid.json), [61 перевірка](Evidence/Lab6/persistence-results.json). [Повний протокол](VALIDATION_LAB6.md) розмежовує виклики реального Meta runtime, перевірку узгодженості JSON та фізичний пристрій.
+Результати збережено у файлах [першого сеансу — Save](Evidence/Lab6/meta/save.json), [другого сеансу — Restore](Evidence/Lab6/meta/restore.json), [локального UUID](Evidence/Lab6/meta/uuid.json) та [61 перевірки](Evidence/Lab6/persistence-results.json). Це 61 порівняння даних, а не 61 окремий запуск Meta. Кнопки в інтерфейсі Meta натискалися автоматизацією миші; кімната синтетична, фізичний пристрій не перевірявся. Виклики Meta runtime і перевірки JSON описано в [повному протоколі](VALIDATION_LAB6.md).
 
-Фінальна Windows-збірка також пройшла окремий запуск: той самий якір відновлено з активним tracking; порівняння з першим Save — 61/61. Докази: [Player](Evidence/Lab6/meta/player.json), [порівняння Player](Evidence/Lab6/player-persistence-results.json), [походження збірки](Evidence/Lab6/player-build-provenance.json).
+Windows-збірка також відновила той самий якір з активним tracking. Порівняння її даних із початковим Save пройшло **61/61 перевірок**; тут використано той самий перший запис збереження. Файли: [Player](Evidence/Lab6/meta/player.json), [порівняння Player](Evidence/Lab6/player-persistence-results.json), [дані збірки](Evidence/Lab6/player-build-provenance.json).
 
 Звіт: [Документ](<Reports/Звіт з лабораторної роботи № 6 — Якимов Віктор ІК-32.docx>).
 
-Варіант 6.1 із багатокористувацькою кімнатою Photon не входить до обраного варіанта 6.2.
+У роботі виконано варіант 6.2. Варіант 6.1 із багатокористувацькою кімнатою Photon не обирався.
 
 ## Готова Windows-збірка
 
